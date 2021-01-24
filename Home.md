@@ -1,21 +1,22 @@
 ## Virtual Handshake-inator Plugin for [Swag|Dag]Badge2021
 
-This repo is my fork including a little plugin system for ease of development (see below for more info),
-and the code for my Virtual Handshake-inator client and server:
-   https://twitter.com/Enderboi/status/1352807738707857408
+This repo is my fork of Aiko, which includes a little plugin hack to make casual code swapping a bit easier, and of course
+and the code for my Virtual Handshake-inator client and server utilising that plugin loader:
+   https://twitter.com/Enderboi/status/1352807738707857408  <-- Hardware proof-of-concept. Alas, the Crafts BoF wasn't available to help :(
 
-* You can checkout this repo and update your badge, or follow the steps below to patch your badge
-with a simple plugin 'system' and then just upload the handshake.py file ;)
+*You can either clone this repo and update your badge (really just main.py, configuration/main.py and the 'plugins' folder)...
+, or follow the steps below to patch your badge with a simple plugin 'system' and then just upload the handshake.py file ;)*
 
-It's intended to both...
+This little project was intended to both..
+## 
+**a)** serve as an learning experience I could share as an example and tutorial project for hacking the SwagBadge2021. SwagBadge is a wifi-enabled dual-screen electronic badge designed for extensibility - built by the wonderful OHMC teamand supplied to lucky attendees of linux.conf.au Online 2021 (the time LCA was held online, due to the COVID-19 Pandemic). DagBadge is the DIY alternative for those unfortunately unable to receive a pre-assembled badge.
 
-**a)** serve as an example and tutorial project for hacking the SwagBadge2021. SwagBadge is a wifi-enabled dual-screen electronic badge designed for extensibility - built by the wonderful OHMC teamand supplied to lucky attendees of linux.conf.au Online 2021 (the time LCA was held online, due to the COVID-19 Pandemic). DagBadge is the DIY alternative for those unfortunately unable to receive a pre-assembled badge.
+**b)** provide a way to allow attendees to actually physically interact (currently just with me :) safely and remotely. 
+The on-badge client provides a slider-based UI to send a command via MQTT with a duration - my badge picks up that
+message and triggers a vibration motor attached to an SAO shield. This motor is attached to my hand... which shakes a bit.
+And so... ***Virtual Handshakes were born!***
 
-**b)** allow attendees to physically interact (currently just with me :) safely and remotely. The on-badge client 
-     can send a signal to my badge via MQTT, triggering a vibration motor attached to my hand. It shakes a bit.
-     And so... ***Virtual Handshakes were born!***
-
-     This project was partially inspired as a COVID-19 alternative and sort of antithesis to Leon Wright's Hug Detector badge - as seen in various evolutions at many previous conferences (https://github.com/techman83/been_hugged) :)
+This project was partially inspired as a COVID-19 alternative and sort of antithesis to Leon Wright's Hug Detector badge - as seen in various evolutions at many previous conferences (https://github.com/techman83/been_hugged) :)
 
 
 - [USAGE - Sending a handshake](#usage---sending-a-handshake)
@@ -78,7 +79,6 @@ def load_plugins():
 # Plugin System - enable with plugins_enabled flag
 if parameter("plugins_enabled"):
   load_plugins()
-
 
 * mkdir 'plugins'
 
