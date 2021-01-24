@@ -1,5 +1,7 @@
 ## Virtual Handshake-inator Plugin for [Swag|Dag]Badge2021
 
+_****Main code for the impatient: https://github.com/Enderboi/aiko_engine_mp/blob/master/plugins/handshake.py****_
+
 This repo is my fork of Aiko, which includes a little plugin hack to make casual code swapping a bit easier, and of course
 and the code for my Virtual Handshake-inator client and server utilising that plugin loader:
    https://twitter.com/Enderboi/status/1352807738707857408  <-- Hardware proof-of-concept. Alas, the Crafts BoF wasn't available to help :(
@@ -17,7 +19,6 @@ message and triggers a vibration motor attached to an SAO shield. This motor is 
 And so... ***Virtual Handshakes were born!***
 
 This project was partially inspired as a COVID-19 alternative and sort of antithesis to Leon Wright's Hug Detector badge - as seen in various evolutions at many previous conferences (https://github.com/techman83/been_hugged) :)
-
 
 - [USAGE - Sending a handshake](#usage---sending-a-handshake)
 - [TODO - Receiving a handshake](#todo---receiving-a-handshake)
