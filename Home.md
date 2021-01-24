@@ -35,7 +35,7 @@ It's intended to both...
   * SAO schematic showing how to use a transistor, diode and resistor to switch a small DC motor
   * Some way to specify a different receipient (MQTT target is currently hardcoded in the plugin file)
 
-## PRE-INSTALL: Using rshell to interact with your badge and upload/edit code ===
+## PRE-INSTALL: Using rshell to interact with your badge and upload/edit code
 You can install rshell with pip on most platforms with a Python environent - '**`pip3 install rshell`**'.
 
 Once installed, you just need to specify your serial port and preferred editor:
